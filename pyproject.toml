@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gnw-lite"
 version = "2.0.0"
-description = "Deterministic 3-track Global Neuronal Workspace (GNW) local cognitive & memory engine with zero-network Decathlon S2 retrieval adapter"
+description = "Deterministic 3-track local cognitive & memory engine inspired by Global Neuronal Workspace (GNW), with zero-network Decathlon S2 retrieval adapter"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"

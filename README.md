@@ -1,6 +1,6 @@
 # GNW-Lite v2.0
 
-基于**全局神经工作空间理论（Global Neuronal Workspace, GNW）**的本地确定性三车道认知与长期记忆引擎，附带零联网离线检索适配器与 PySide6 桌面端。
+受**全局神经工作空间理论（Global Neuronal Workspace, GNW）**启发的本地确定性三车道认知与长期记忆引擎，附带零联网离线检索适配器与 PySide6 桌面端。
 
 ## 核心特性
 
