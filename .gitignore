@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# 运行期数据库（体积大、可由脚本重建；每次运行都带 UTC 时间戳）
+data/**/*.db
+data/**/*.db-shm
+data/**/*.db-wal
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/_*.log
+
+# 临时探针
+benchmarks/_diag_*.py
+benchmarks/_probe_reconstruct.py
+
+# ui_violet 运行期观测日志与自查截图
+data/obs_v153/
+data/ui_violet_shots/
+data/*_media/
+ui_violet/*.lnk
